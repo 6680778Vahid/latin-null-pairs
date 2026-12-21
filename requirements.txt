@@ -1,0 +1,3 @@
+numpy
+# only for search/search_order12.py:
+# ortools

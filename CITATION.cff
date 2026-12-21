@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Null pairs of Latin squares"
+type: software
+authors:
+  - family-names: Dabbaghian
+    given-names: Vahid
+    affiliation: "British Columbia Institute of Technology (BCIT); ITEM Group Inc."
+    email: vdabbaghian@bcit.ca
+version: 1.0.0
+license: MIT
+# After archiving a release on Zenodo, add:
+# doi: 10.5281/zenodo.XXXXXXX

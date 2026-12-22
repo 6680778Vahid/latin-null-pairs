@@ -74,8 +74,8 @@ The folder `search` contains the programs that found the explicit data. They are
 
 ## Use of AI
 
-The code in this repository was written by the AI system Claude (Anthropic), which also proposed the
-theorem and the constructions. The paper describes this in detail.
+Claude (Anthropic) was used to assist with software development, implementation of mathematical constructions, 
+and computational testing. The author is responsible for the mathematical results, proofs, and conclusions.
 
 ## Licence
 

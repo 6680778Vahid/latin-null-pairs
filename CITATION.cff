@@ -9,5 +9,5 @@ authors:
     email: vdabbaghian@bcit.ca
 version: 1.0.0
 license: MIT
-# After archiving a release on Zenodo, add:
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.25542638
+repository-code: "https://github.com/6680778Vahid/latin-null-pairs"

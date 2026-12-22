@@ -1,5 +1,7 @@
 # Null pairs of Latin squares
 
+[![DOI](https://zenodo.org/badge/github/1506220497.svg)](https://doi.org/10.5281/zenodo.25542637)
+
 A **null pair** of order *n* is a pair (*A*, *B*) of Latin squares of order *n*, with the symbols
 0, 1, …, *n*−1, such that every entry of the integer matrix product *AB* is divisible by *n*.
 
